@@ -22,6 +22,8 @@ Macro F1 is the main metric because it gives all four classes equal weight.
 | CNV | 0.584 | 0.936 | 0.719 | 34.4% |
 | Drusen | 0.738 | 0.248 | 0.371 | 8.0% |
 
+![CNN confusion matrix on the test set](images/confusion-matrix.png)
+
 **What we learned**
 
 - The CNN clearly beats the baseline, but it leans towards the two largest classes: CNV and Normal receive 737 of the 1,000 test predictions.
@@ -41,6 +43,8 @@ Macro F1 is the main metric because it gives all four classes equal weight.
 | Normal | 46,026 | 5,114 | 250 |
 | **Total** | **97,477** | **10,832** | **1,000** |
 
+![Sample training scans from each class](images/sample-scans.png)
+
 ## 🔍 How it works
 
 1. **Prepare:** scale pixel values to 0–1 and convert the images to PyTorch tensors
@@ -57,16 +61,16 @@ Macro F1 is the main metric because it gives all four classes equal weight.
 
 ## 📁 Contents
 
-- [`Deep_Learning_Project_Final.ipynb`](Deep_Learning_Project_Final.ipynb): the full notebook with code, charts and analysis
+- [`octmnist_classification.ipynb`](octmnist_classification.ipynb): the full notebook with code, charts and analysis
 
 ## ▶️ Running it
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/Multiclass-Classification-Under-Class-Imbalance-Using-OCTMNIST/blob/main/Deep_Learning_Project_Final.ipynb) and select **Runtime → Run all**. The dataset (about 55 MB) downloads automatically.
+[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/Multiclass-Classification-Under-Class-Imbalance-Using-OCTMNIST/blob/main/octmnist_classification.ipynb) and select **Runtime → Run all**. The dataset (about 55 MB) downloads automatically.
 
 To run it in Jupyter, install the libraries first:
 
 ```bash
-pip install medmnist torch scikit-learn pandas matplotlib
+pip install -r requirements.txt
 ```
 
 ## 👥 Team
