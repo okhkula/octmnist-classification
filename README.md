@@ -65,7 +65,7 @@ Macro F1 is the main metric because it gives all four classes equal weight.
 
 ## ▶️ Running it
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/Multiclass-Classification-Under-Class-Imbalance-Using-OCTMNIST/blob/main/octmnist_classification.ipynb) and select **Runtime → Run all**. The dataset (about 55 MB) downloads automatically.
+[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/octmnist-classification/blob/main/octmnist_classification.ipynb) and select **Runtime → Run all**. The dataset (about 55 MB) downloads automatically.
 
 To run it in Jupyter, install the libraries first:
 
